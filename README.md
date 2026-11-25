@@ -24,3 +24,12 @@ A real-time, browser-based hand-tracking visualizer built with MediaPipe and you
 - Web Camera API (`getUserMedia`)
 
 ## How It Works
+
+
+## Project Demo
+
+### Close-Range Hand Tracking
+![Close-range tracking](screenshots/close.png)
+
+### Far-Range Hand Tracking
+![Far-range tracking](screenshots/far.png)
