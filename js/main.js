@@ -3,7 +3,7 @@
 // modules, owns the render loop, and handles the activate/cleanup flow.
 
 import { checkBrowserSupport, loadHandLandmarker, startCamera, stopCamera, detectHands }
-  from "./handTracking.js";
+  from "./handtracking.js";
 import { mirrorPoint, drawHandSkeleton, drawJoints, drawFingertipGlow,
   drawGlitchDots, drawPinchArc, drawInterHandRibbons, fadeCanvas }
   from "./effects.js";
